@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500&family=IBM+Plex+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}html,body{width:100%;height:100%;overflow:hidden;background:#e9e6dc}a{color:#292826;text-decoration:none}a:hover{color:#000}</style>
+</helmet>
+<div style="position:fixed;inset:0;overflow:hidden;background:#e9e6dc;color:#1c1c1b;cursor:crosshair">
+  <img src="assets/paper.svg" alt="" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;display:block">
+  <div ref="{{ veilRef }}" style="position:fixed;inset:0;pointer-events:none;background:linear-gradient(173deg,rgba(43,39,41,.28),rgba(49,45,46,.52) 50%,rgba(23,25,25,.73))"></div>
+  <div style="position:fixed;inset:0;isolation:isolate">
+    <header lang="en" style="position:absolute;left:3.5vw;right:3.5vw;top:3.6vh;z-index:4;display:flex;justify-content:space-between;align-items:flex-start;gap:2vw;font:600 clamp(13px,1.7vw,28px)/.94 Arial,sans-serif;letter-spacing:-.055em;color:#292826" ref="{{ headRef }}">
+      <p>BEFORE YOU NAME IT,<br>LOOK AGAIN.</p>
+      <p style="font:600 clamp(9px,.72vw,12px)/1.22 Arial,sans-serif;letter-spacing:.01em;text-align:right">AN EXHIBITION ON ATTENTION<br>GOYO MUSEUM OF ART<br>EXHIBITION HALL 2</p>
+    </header>
+    <div ref="{{ fxRef }}" style="position:absolute;width:0;height:0"></div>
+    <div ref="{{ g1Ref }}" style="position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(95vw,209vh);z-index:2;opacity:0;pointer-events:none;will-change:filter,transform,opacity">
+      <div style="width:100%;aspect-ratio:1920/690;background:url(assets/img1.png) center/contain no-repeat"></div>
+    </div>
+    <div ref="{{ g2Ref }}" style="position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(95vw,209vh);z-index:2;opacity:0;pointer-events:none;will-change:filter,transform,opacity">
+      <div style="width:100%;aspect-ratio:1920/690;background:url(assets/img1.png) center/contain no-repeat"></div>
+    </div>
+    <div ref="{{ objRef }}" style="position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(95vw,209vh);z-index:2;pointer-events:none;will-change:filter,transform,opacity">
+      <div style="position:relative;width:100%;aspect-ratio:1920/690;background:url(assets/img1.png) center/contain no-repeat">
+        <div ref="{{ focusRef }}" style="position:absolute;inset:0;background:url(assets/img3.png) center/contain no-repeat"></div>
+      </div>
+    </div>
+    <div ref="{{ milkRef }}" aria-hidden="true" style="position:fixed;inset:-16%;z-index:3;pointer-events:none;opacity:0;will-change:opacity,transform;background:radial-gradient(ellipse at 35% 50%,#fffef6 0%,#faf8eecc 17%,transparent 54%),radial-gradient(ellipse at 74% 36%,#f7f6efe0 0%,#f7f6ef88 19%,transparent 54%),linear-gradient(112deg,transparent 12%,#eeece166 49%,transparent 85%)"></div>
+    <div ref="{{ orbitRef }}" style="position:fixed;inset:0;z-index:3;pointer-events:none;mix-blend-mode:difference;color:#e8e7e4"></div>
+    <footer lang="en" ref="{{ footRef }}" style="position:absolute;left:3.5vw;right:3.5vw;bottom:3.8vh;z-index:4;display:flex;justify-content:space-between;align-items:flex-end;gap:2vw;font:600 clamp(13px,1.7vw,28px)/.94 Arial,sans-serif;letter-spacing:-.055em;color:#fffaf4">
+      <p>STAY WITH<br>WHAT YOU SEE.<small style="display:block;font:500 clamp(9px,.7vw,12px)/1.4 Arial,sans-serif;letter-spacing:.045em;margin-top:.8em">AFTER SIMONE WEIL · GRAVITY AND GRACE</small></p>
+      <p style="font:600 clamp(9px,.72vw,12px)/1.22 Arial,sans-serif;letter-spacing:.01em;text-align:right">MAR 06 — APR 26, 2027<br>11:00 AM — 7:00 PM · CLOSED MONDAYS<br>ADMISSION KRW 5,000<br>ATTENTION@GOYO.MUSEUM</p>
+    </footer>
+  </div>
+  <div style="position:fixed;inset:0;z-index:5;pointer-events:none;background-image:url(assets/img2.png);background-size:135px 135px;opacity:.19;mix-blend-mode:soft-light"></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;intensity&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0,&quot;max&quot;:2,&quot;step&quot;:0.1,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;말&quot;},&quot;language&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;Mixed&quot;,&quot;options&quot;:[&quot;Mixed&quot;,&quot;한국어&quot;,&quot;日本語&quot;,&quot;English&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;말&quot;},&quot;wordScale&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:1,&quot;min&quot;:0.7,&quot;max&quot;:1.6,&quot;step&quot;:0.05,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;말&quot;},&quot;stillSeconds&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:4,&quot;min&quot;:2,&quot;max&quot;:10,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;움직임&quot;}}">
+const PHRASES = [
+  ["넌|내가|잘|알지", "君のことは|よく|知ってる", "I|know|you|well"],
+  ["그건|이미|다|봤어", "それは|もう|全部|見た", "I've|already|seen|it|all"],
+  ["결국|다|똑같아", "結局|みんな|同じ", "It's|all|the|same|in|the|end"],
+  ["조금만|더|가지면", "あと|少しだけ|あれば", "If|only|I|had|a|little|more"],
+  ["당연히|내|것이야", "当然|わたしの|もの", "Of|course|it's|mine"],
+  ["알아|다|안다고", "わかってる、|全部|わかってる", "I|know,|I|know|it|all"],
+  ["이번엔|꼭|붙잡을|거야", "今度こそ|掴んで|みせる", "This|time|I'll|hold|on"],
+  ["뻔한|얘기잖아", "よくある|話でしょ", "Same|old|story"],
+  ["빨리|다음으로", "早く|次へ", "Quick,|on|to|the|next"],
+  ["나는|틀리지|않아", "わたしは|間違って|ない", "I'm|never|wrong"],
+  ["원래|그런|사람이야", "もともと|そういう|人だよ", "That's|just|how|they|are"],
+  ["척|보면|알아", "見れば|わかる", "I|can|tell|at|a|glance"],
+  ["더|빨리|더|많이", "もっと早く、|もっと|多く", "Faster,|more|and|more"],
+  ["그건|중요하지|않아", "それは|大事じゃ|ない", "That|doesn't|matter"],
+  ["다음엔|더|잘할|거야", "次は|もっと|うまくやる", "Next|time|I'll|do|better"],
+  ["보나|마나야", "見る|までも|ない", "No|need|to|even|look"],
+  ["지금은|바빠", "今は|忙しい", "Not|now,|I'm|busy"],
+  ["그냥|넘어가자", "もう|いいよ、|流そう", "Let's|just|let|it|go"],
+  ["다|내|덕분이야", "全部|わたしの|おかげ", "All|thanks|to|me"],
+  ["그럴|줄|알았어", "そうだと|思った", "I|knew|it"],
+  ["한|번만|더", "もう|一回|だけ", "Just|one|more|time"],
+  ["놓치면|안|돼", "逃しちゃ|だめ", "Can't|miss|this"],
+  ["이미|늦었어", "もう|遅い", "It's|already|too|late"],
+  ["누구나|다|그래", "誰だって|そう", "Everyone's|like|that"]
+];
+const LANGS = ["ko", "ja", "en"];
+// layer recipe: 3 horizontal slices + 2 hairline-striped echoes
+const SLICE = [
+  "clip-path:inset(-10% -30% 66% -30%)",
+  "clip-path:inset(38% -30% 34% -30%)",
+  "clip-path:inset(70% -30% -10% -30%)",
+  "opacity:.92;-webkit-mask-image:repeating-linear-gradient(180deg,#000 0 .06em,transparent .06em .14em);mask-image:repeating-linear-gradient(180deg,#000 0 .06em,transparent .06em .14em)",
+  "opacity:.8;clip-path:inset(46% -30% -10% -30%);-webkit-mask-image:repeating-linear-gradient(180deg,#000 0 .045em,transparent .045em .11em);mask-image:repeating-linear-gradient(180deg,#000 0 .045em,transparent .045em .11em)"
+];
+const REST_X = [0, .11, -.07, .3, -.2];
+const REST_Y = [0, 0, 0, -.05, .22];
+const STRETCH = [0, .06, 0, .1, .18];
+const SHEAR = [.8, 1.15, 1.5, 1.9, 2.4];
+const SIZES = [16, 20, 24, 18, 30, 21, 36, 19];
+
+function form(src, lang) {
+  const parts = src.split("|"), sep = lang === "ja" ? "" : " ";
+  let text = "", bounds = new Set();
+  parts.forEach((p, i) => { if (i) text += sep; text += p; bounds.add(text.length); });
+  return { text, first: parts[0].length, bounds };
+}
+const ease = n => { n = Math.max(0, Math.min(1, n)); return n * n * (3 - 2 * n); };
+const rnd = () => Math.random() * 2 - 1;
+
+class Component extends DCLogic {
+  veilRef = React.createRef(); headRef = React.createRef(); footRef = React.createRef(); fxRef = React.createRef();
+  g1Ref = React.createRef(); g2Ref = React.createRef(); objRef = React.createRef(); focusRef = React.createRef();
+  milkRef = React.createRef(); orbitRef = React.createRef();
+
+  renderVals() {
+    return { veilRef: this.veilRef, headRef: this.headRef, footRef: this.footRef, fxRef: this.fxRef, g1Ref: this.g1Ref,
+      g2Ref: this.g2Ref, objRef: this.objRef, focusRef: this.focusRef, milkRef: this.milkRef, orbitRef: this.orbitRef };
+  }
+
+  langMode() { const m = this.props.language ?? "Mixed"; return m === "한국어" ? 0 : m === "日本語" ? 1 : m === "English" ? 2 : -1; }
+
+  setText(w, s) { w.sizer.textContent = s; for (const l of w.layers) l.textContent = s; }
+
+  applyLang(w, lang) {
+    w.lang = lang; const f = w.forms[lang];
+    w.text = f.text; w.first = f.first; w.bounds = f.bounds;
+    w.el.lang = LANGS[lang];
+  }
+
+  buildWords() {
+    const orbit = this.orbitRef.current; orbit.innerHTML = "";
+    const mode = this.langMode();
+    this.words = PHRASES.map((p, i) => {
+      const el = document.createElement("div");
+      el.style.cssText = "position:absolute;left:0;top:0;white-space:nowrap;line-height:1.12;font-weight:400;letter-spacing:.015em;text-transform:uppercase;font-family:'IBM Plex Sans KR','IBM Plex Sans JP','IBM Plex Sans',sans-serif";
+      const sizer = document.createElement("span"); sizer.style.cssText = "visibility:hidden;display:block";
+      el.appendChild(sizer);
+      const layers = SLICE.map(css => {
+        const s = document.createElement("span");
+        s.style.cssText = "position:absolute;left:0;top:0;display:block;transform-origin:0 50%;will-change:transform;" + css;
+        el.appendChild(s); return s;
+      });
+      orbit.appendChild(el);
+      const w = { el, sizer, layers, forms: p.map((src, k) => form(src, LANGS[k])), shown: -1, kick: 0,
+        base: SIZES[(i * 5) % SIZES.length], r: SLICE.map(rnd), ph: Math.random() * 6.28,
+        interval: 120 + ((i * 11) % PHRASES.length) * 8,
+        nextLetter: performance.now() + 400 + ((i * 7) % PHRASES.length) * 155,
+        offset: Math.random() * .35 };
+      this.applyLang(w, mode < 0 ? i % 3 : mode);
+      return w;
+    });
+    this.layoutWords();
+  }
+
+  layoutWords() {
+    const W = window.innerWidth, H = window.innerHeight; let seed = 11;
+    const rand = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+    const box = (el, m) => { const r = el.getBoundingClientRect(); return { l: r.left - m, r: r.right + m, t: r.top - m, b: r.bottom + m }; };
+    const hit = (a, b) => a.l < b.r && a.r > b.l && a.t < b.b && a.b > b.t;
+    const blocked = [box(this.headRef.current, 14), box(this.footRef.current, 14)];
+    const f = Math.max(.78, Math.min(1.3, W / 1500)) * (this.props.wordScale ?? 1);
+    const mode = this.langMode();
+    for (const w of this.words) {
+      let placed = false;
+      for (let shrink = 1; shrink > .45 && !placed; shrink *= .85) {
+        w.size = w.base * f * shrink; w.el.style.fontSize = w.size + "px";
+        let ww = 0, wh = 0;
+        (mode < 0 ? w.forms : [w.forms[w.lang]]).forEach(fm => { this.setText(w, fm.text); ww = Math.max(ww, w.el.offsetWidth); wh = Math.max(wh, w.el.offsetHeight); });
+        ww += w.size * .4; wh += w.size * .3;
+        for (let k = 0; k < 300; k++) {
+          const x = W * .04 + rand() * Math.max(0, W * .92 - ww), y = H * .11 + rand() * H * .66;
+          const me = { l: x - 10, r: x + ww + 10, t: y - 8, b: y + wh + 8 };
+          if (!blocked.some(b => hit(me, b))) { blocked.push(me); w.el.style.left = x + "px"; w.el.style.top = y + "px"; placed = true; break; }
+        }
+      }
+      w.el.style.display = placed ? "" : "none";
+      w.shown = Math.max(w.first, Math.min(w.shown, w.text.length));
+      this.setText(w, w.text.slice(0, w.shown));
+    }
+  }
+
+  componentDidMount() {
+    this.fxRef.current.innerHTML = '<svg width="0" height="0" style="position:absolute"><filter id="morph" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.006 0.009" numOctaves="2" seed="3" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></svg>';
+    const turb = this.fxRef.current.querySelector("feTurbulence"), disp = this.fxRef.current.querySelector("feDisplacementMap");
+    this.buildWords();
+    if (document.fonts) document.fonts.ready.then(() => this.words && this.layoutWords());
+
+    let noise = 0, noiseAtStop = 0, last = performance.now(), lastMove = last, prevX = null, prevY = null;
+    let dirX = 0, dirY = 0, driftX = 0, driftY = 0, previous = performance.now(), lastBlur = -1;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const still = () => this.props.stillSeconds ?? 4;
+
+    const onMove = e => {
+      const now = performance.now();
+      if (now - last > still() * 1000) {
+        const mode = this.langMode();
+        this.words.forEach((w, i) => {
+          if (w.shown === w.text.length) {
+            if (mode < 0) this.applyLang(w, (w.lang + 1) % 3);
+            w.shown = w.first; w.kick = 1; w.r = w.r.map(rnd);
+            this.setText(w, w.text.slice(0, w.first));
+            w.nextLetter = now + 500 + (i * 7 % this.words.length) * 155;
+          }
+        });
+      }
+      if (prevX !== null) {
+        const moved = Math.hypot(e.clientX - prevX, e.clientY - prevY), speed = moved / Math.max(10, now - lastMove);
+        noise = Math.min(1, noise + moved * (1 + Math.min(2, speed)) / 1500);
+        if (moved > 0) { dirX = (e.clientX - prevX) / moved; dirY = (e.clientY - prevY) / moved; }
+        lastMove = now;
+      }
+      prevX = e.clientX; prevY = e.clientY; noiseAtStop = noise; last = now;
+    };
+    const onPoke = () => { noise = Math.min(1, noise + .05); noiseAtStop = noise; last = performance.now(); };
+    const release = () => { noiseAtStop = noise; last = performance.now(); prevX = prevY = null; };
+    const onResize = () => this.layoutWords();
+    this.listeners = [["pointermove", onMove], ["pointerdown", onPoke], ["keydown", onPoke], ["wheel", onPoke], ["pointerup", release], ["pointercancel", release], ["blur", release], ["resize", onResize]];
+    this.listeners.forEach(([ev, fn]) => window.addEventListener(ev, fn));
+    document.addEventListener("pointerleave", release);
+    this.release = release;
+
+    const obj = this.objRef.current, g1 = this.g1Ref.current, g2 = this.g2Ref.current;
+    const draw = now => {
+      const dt = Math.min(.05, (now - previous) / 1000); previous = now;
+      const STILL = still(), sec = Math.min(STILL, (now - last) / 1000);
+      if (sec > .15) noise = noiseAtStop * (1 - ease(sec / STILL));
+      const n = noise, t = now / 1000, I = this.props.intensity ?? 1;
+      this.focusRef.current.style.opacity = String(1 - n);
+      this.veilRef.current.style.opacity = String(1 - n * .3);
+      const spread = reduced ? 0 : n, follow = 1 - Math.exp(-dt * 4);
+      driftX += (dirX * spread - driftX) * follow; driftY += (dirY * spread - driftY) * follow;
+      const milk = this.milkRef.current;
+      milk.style.opacity = (.85 * n * n).toFixed(3);
+      milk.style.transform = "translate(" + (-driftX * 6) + "%," + (-driftY * 5) + "%)";
+      turb.setAttribute("baseFrequency", (0.005 + Math.sin(t * .35) * .0015).toFixed(5) + " " + (0.008 + Math.cos(t * .27) * .002).toFixed(5));
+      disp.setAttribute("scale", (n * (reduced ? 30 : 205)).toFixed(1));
+      const blur = Math.round(n * 62);
+      if (blur !== lastBlur) {
+        obj.style.filter = (n > .01 ? "url(#morph) " : "") + "blur(" + blur + "px)";
+        g1.style.filter = "blur(" + Math.round(n * 80) + "px)";
+        g2.style.filter = "blur(" + Math.round(n * 26) + "px)";
+        lastBlur = blur;
+      }
+      obj.style.opacity = String(1 - n * .35);
+      g1.style.opacity = String(n * .55);
+      g1.style.transform = "translate(calc(-50% + " + (Math.sin(t * .7) * n * 140) + "px), calc(-50% + " + (Math.cos(t * .5) * n * 60) + "px)) scale(" + (1 + n * .35) + ")";
+      g2.style.opacity = String(n * .4);
+      g2.style.transform = "translate(-50%, calc(-50% + " + (n * 40) + "px)) scaleX(" + (1 + n * 1.1) + ") scaleY(" + (1 - n * .3) + ")";
+
+      for (const w of this.words) {
+        w.kick *= Math.exp(-dt * 7);
+        if (w.shown < w.text.length && now >= w.nextLetter) {
+          w.shown++;
+          this.setText(w, w.text.slice(0, w.shown));
+          w.kick = Math.min(1, w.kick + .7); w.r = w.r.map(rnd);
+          w.nextLetter = now + w.interval * (w.bounds.has(w.shown) ? 2.8 : 1);
+        }
+        const s = w.size, k = reduced ? 0 : w.kick, tr = (.35 + w.offset * 2) * spread;
+        for (let j = 0; j < 5; j++) {
+          const r = w.r[j];
+          const x = s * (REST_X[j] * I + r * (.12 * n * I + .4 * k)) + Math.sin(t * 2.3 + w.ph + j * 1.7) * spread * I * s * .06 - driftX * tr * 22 * SHEAR[j];
+          const y = s * (REST_Y[j] * I + r * .04 * k) - driftY * tr * 16 * SHEAR[j];
+          const sx = 1 + STRETCH[j] * I + spread * I * .14 * Math.abs(r);
+          w.layers[j].style.transform = "translate(" + x.toFixed(2) + "px," + y.toFixed(2) + "px) scaleX(" + sx.toFixed(3) + ")";
+        }
+      }
+      this.raf = requestAnimationFrame(draw);
+    };
+    this.raf = requestAnimationFrame(draw);
+  }
+
+  componentDidUpdate(prev) {
+    if (!this.words) return;
+    if (prev.language !== this.props.language) this.buildWords();
+    else if (prev.wordScale !== this.props.wordScale) this.layoutWords();
+  }
+
+  componentWillUnmount() {
+    cancelAnimationFrame(this.raf);
+    (this.listeners || []).forEach(([ev, fn]) => window.removeEventListener(ev, fn));
+    if (this.release) document.removeEventListener("pointerleave", this.release);
+  }
+}
+</script>
+</body>
+</html>
